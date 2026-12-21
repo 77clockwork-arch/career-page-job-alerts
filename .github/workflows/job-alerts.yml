@@ -1,0 +1,23 @@
+name: Job alerts
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # every day at 6:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  alert:
+    if: github.repository != '77clockwork-arch/career-page-job-alerts' # the template itself has no token
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 alert.py
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
