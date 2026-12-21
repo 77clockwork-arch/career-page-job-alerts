@@ -2,7 +2,7 @@
 
 Every morning this opens an issue in your repository with the jobs that are new since yesterday, and GitHub emails it to you. It searches the career pages of 15,000 companies on Greenhouse, Lever, Ashby, Personio, Recruitee and Teamtailor.
 
-This is what an issue looks like:
+This is what an issue looks like ([here is a real one](https://github.com/77clockwork-arch/career-page-job-alerts/issues/1)):
 
 > **3 new jobs, December 21**
 >
